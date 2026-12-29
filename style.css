@@ -1,0 +1,24 @@
+@font-face { font-family: "Courier Prime"; font-weight: 400; src: url(courier-prime-400.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Courier Prime"; font-weight: 700; src: url(courier-prime-700.woff2) format("woff2"); font-display: swap; }
+:root { --peach: #fbe3cc; --paper: #fffaf5; --tape: #b9b1b1; --ink: #1f1e1c; --soft: #4a4642; --rust: #c75f00; --line: #cdb39a; --ebay: #0968f6; --bricklink: #111; --owl: #3fb5f7; }
+* { box-sizing: border-box; margin: 0; }
+body { font: 400 18px/1.55 "Courier Prime", "Courier New", monospace; color: var(--ink); background: var(--peach) radial-gradient(circle, #f6d8bb 1.5px, transparent 2px) 0 0 / 14px 14px; }
+a { color: var(--ink); text-decoration-color: var(--rust); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+h2 { font-size: 30px; line-height: 1.2; }
+.paper { position: relative; filter: drop-shadow(0 1px 1px rgba(0,0,0,.08)) drop-shadow(0 8px 9px rgba(120,60,0,.24)); }
+.sheet { background: var(--paper);
+  --z: 12px; -webkit-mask: conic-gradient(from 135deg at top, #0000, #000 1deg 89deg, #0000 90deg) top / var(--z) 51% repeat-x, conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom / var(--z) 51% repeat-x;
+  mask: conic-gradient(from 135deg at top, #0000, #000 1deg 89deg, #0000 90deg) top / var(--z) 51% repeat-x, conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom / var(--z) 51% repeat-x; }
+.stick { position: absolute; z-index: 1; top: -12px; width: 128px; height: 28px; background: var(--tape); opacity: .94;
+  clip-path: polygon(0 0, 98% 0, 100% 20%, 97% 40%, 100% 60%, 97% 80%, 99% 100%, 1% 100%, 3% 80%, 0 60%, 3% 40%, 0 20%); }
+.ticks { list-style: none; padding: 0; }
+.ticks li { display: flex; align-items: baseline; gap: 10px; padding: 7px 0; font-weight: 700; font-size: 19px; text-transform: uppercase; }
+.ticks i { flex: 1; border-bottom: 2px dotted var(--line); } .ticks em { font: 700 20px/1 "DejaVu Sans", "Segoe UI Symbol", sans-serif; color: var(--rust); }
+.btn { display: block; text-align: center; font-weight: 700; font-size: 21px; line-height: 1.2; text-decoration: none; padding: 17px 12px 13px; border-radius: 8px; color: #fff; }
+.btn:hover { text-decoration: underline; text-decoration-color: currentColor; }
+.ebay { background: var(--ebay); } .bricklink { background: var(--bricklink); } .owl { background: var(--owl); color: var(--ink); }
+.addr { font-weight: 700; font-size: 15px; overflow-wrap: anywhere; }
+.sign { font-weight: 700; font-size: 22px; color: var(--rust); }
+footer { font-size: 16px; color: var(--soft); } footer p { max-width: 76ch; } footer p + p { margin-top: 12px; }
+.tag, .end p { text-wrap: balance; }
